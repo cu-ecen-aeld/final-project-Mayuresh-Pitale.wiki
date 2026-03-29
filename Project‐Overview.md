@@ -1,6 +1,6 @@
 # Project Overview: Smart Edge Sensor Node with Local Machine Learning Inference
 
-**Project Goals and Motivation**
+## 1. Project Goals and Motivation
 In modern industrial settings, transmitting continuous, high-frequency machine vibration data to a central cloud server is bandwidth-intensive and introduces significant latency. The goal of this project is to build a localized predictive maintenance edge node. It captures high-frequency vibration data via a custom character driver, passes it through an IPC pipeline, and runs a lightweight Machine Learning Autoencoder locally to detect anomalies. 
 
 ## 2. System Architecture Deep Dive
@@ -25,6 +25,10 @@ A C/C++ multithreaded application utilizing `pthreads`.
 * **Thread 2 (Inference Engine):** Loads a pre-trained TensorFlow Lite Autoencoder flatbuffer (`.tflite`). It consumes the queue data, computes the Mean Squared Error (MSE) of the vibration wave reconstruction, and flags an anomaly if the MSE crosses a defined threshold.
 
 ## 3. Hardware Platform & Schematics
+
+**Selected Hardware Platform**
+* **Target:** Raspberry Pi 4B (Supported x86_64 host environment for building).
+* **Support Details:** The Raspberry Pi 4B is fully supported by the base Buildroot configurations (`raspberrypi4_64_defconfig`). The device tree will be overlaid to enable the `i2c-bcm2835` hardware bus for the sensor.
 * **Target Host:** Raspberry Pi 4B (Broadcom BCM2711, Quad core Cortex-A72). 
 * **Sensor:** MPU6050 6-DoF IMU (Accelerometer & Gyroscope).
 
@@ -37,42 +41,33 @@ A C/C++ multithreaded application utilizing `pthreads`.
 | Pin 5 | GPIO 3 (SCL) | SCL | I2C Clock Line |
 | Pin 7 | GPIO 4 | INT | Triggers Kernel Interrupts |
 
-**Target Build System**
+## 4. Target Build System
 The project will use **Buildroot** to generate the custom, minimal Linux root filesystem.
 
-**Selected Hardware Platform**
-* **Target:** Raspberry Pi 4B (Supported x86_64 host environment for building).
-* **Support Details:** The Raspberry Pi 4B is fully supported by the base Buildroot configurations (`raspberrypi4_64_defconfig`). The device tree will be overlaid to enable the `i2c-bcm2835` hardware bus for the sensor.
-
-**Open Source Projects**
+## 5. Open Source Projects
 * TensorFlow Lite for Microcontrollers (C++ ML inference engine): https://github.com/tensorflow/tflite-micro
 * Buildroot (OS generation): https://github.com/buildroot/buildroot
 * Linux Kernel (Custom character driver): https://github.com/torvalds/linux
 
-**Previous Assignment Content**
+## 6. Previous Assignment Content
 I do not intend to use previous assignment content. The driver, application, and buildroot configurations will be developed specifically for this final deliverable. 
 
-**Previously Discussed Course Content**
+## 7. Previously Discussed Course Content
 * **Linux Kernel Driver Development:** Building character drivers, utilizing `file_operations` (`.read`, `.open`), and managing memory.
 * **Concurrency & Threading:** Utilizing `pthreads` to run concurrent processes.
 * **Interrupts and Deferred Work:** Using kernel interrupts mapped to GPIO pins and managing I2C reads via workqueues.
 
-**New Content**
+## 8. New Content
 * **POSIX Message Queues:** Implementing `mq_open` and `mq_send` for high-speed IPC.
 * **Local Machine Learning on the Edge:** Cross-compiling the TensorFlow Lite C++ API within a Buildroot package and executing a `.tflite` flatbuffer.
 
-**Other Course Integration**
+## 9. Other Course Integration
 I do not intend to use this project with another course. 
 
-**Source Code Organization**
+## 10. Source Code Organization
 The project will be split across two new public repositories:
 * **Build System Repository:** Will hold the Buildroot external tree and defconfigs.
 * **Source Code Repository:** Will hold the kernel character driver and the user-space C++ application.
 
-**Team Members**
-This is a single-member project. 
-* **Member:** Mayuresh Rajesh Pitale
-* **Role:** Full-stack development (Systems Architecture, Kernel Driver Engineering, and User-Space Application Development).
-
-**Shared Schedule Page**
+## 11. Shared Schedule Page
 * **Link to Project Kanban Board:** https://github.com/users/Mayuresh-Pitale/projects/4
