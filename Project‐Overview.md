@@ -1,4 +1,4 @@
-![alt](url)# Project Overview: Smart Edge Sensor Node with Local Machine Learning Inference
+# Project Overview: Smart Edge Sensor Node with Local Machine Learning Inference
 
 ## 1. Project Goals and Motivation
 In modern industrial settings, transmitting continuous, high-frequency machine vibration data to a central cloud server is bandwidth-intensive and introduces significant latency. The goal of this project is to build a localized predictive maintenance edge node. It captures high-frequency vibration data via a custom character driver, passes it through an IPC pipeline, and runs a lightweight Machine Learning Autoencoder locally to detect anomalies. 
