@@ -34,7 +34,7 @@ A C/C++ multithreaded application utilizing `pthreads`.
 * **Target:** Raspberry Pi 4B (Supported x86_64 host environment for building).
 * **Support Details:** The Raspberry Pi 4B is fully supported by the base Buildroot configurations (`raspberrypi4_64_defconfig`). The device tree will be overlaid to enable the `i2c-bcm2835` hardware bus for the sensor.
 * **Target Host:** Raspberry Pi 4B (Broadcom BCM2711, Quad core Cortex-A72). 
-* **Sensor:** MPU6050 6-DoF IMU (Accelerometer & Gyroscope).
+* **Sensor:** MPU6050 (Accelerometer & Gyroscope).
 
 **Wiring Mapping (RPi 4B to MPU6050):**
 | RPi 4B Pin | RPi Function | MPU6050 Pin | Purpose |
