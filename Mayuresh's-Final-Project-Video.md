@@ -1,7 +1,5 @@
-# Mayuresh Pitale Final Project Video
-
 ## Overview
-This page provides an overview of **Mayuresh Pitale's** contribution to the **VibraEdge Sentinel** (Smart Edge Sensor Node) project for ECEN 5013. My focus was on the end-to-end integration of the embedded Linux system, kernel-level sensor interfacing, and native C++ inference.
+This page provides an overview of **Mayuresh Pitale's** contribution to the **Smart Edge Sensor Node with Local Machine Learning Inference project for ECEN 5013. My focus was on the end-to-end integration of the embedded Linux system, kernel-level sensor interfacing, and native C++ inference.
 
 ## Video Outline
 
