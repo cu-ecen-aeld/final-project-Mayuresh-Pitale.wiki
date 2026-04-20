@@ -51,4 +51,4 @@ A high-performance C++ multithreaded application utilizing `pthreads`.
 * **Build System Caching:** Overcame persistent Buildroot caching issues ("Ghost Binaries") by utilizing manual cross-compilation and `sync` commands to ensure binary integrity on the SD card.
 
 ## 6. Student Video Demos
-* [[Mayuresh Pitale Final Project Video]]https://github.com/cu-ecen-aeld/final-project-Mayuresh-Pitale/wiki/Mayuresh's-Final-Project-Video
+* [Mayuresh's Final Project Video](https://github.com/cu-ecen-aeld/final-project-Mayuresh-Pitale/wiki/Mayuresh's-Final-Project-Video)
