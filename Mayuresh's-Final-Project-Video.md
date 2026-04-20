@@ -3,7 +3,7 @@ This page provides an overview of **Mayuresh Pitale's** contribution to the **Vi
 
 ## Video Outline
 
-**Link to Video:** [https://drive.google.com/file/d/1a3ioYFN5JV2iKHHggrW1dPj_m5HPAkjq/view?usp=drive_link]
+**Link to Video:** [(https://drive.google.com/file/d/1a3ioYFN5JV2iKHHggrW1dPj_m5HPAkjq/view?usp=drive_link)]
 
 **The video demonstrates:**
 * **System Boot & Driver Loading:** Powering on the Raspberry Pi 4 with a custom Buildroot image and inserting the `vibra_sensor.ko` kernel module.
